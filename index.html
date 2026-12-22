@@ -1,0 +1,487 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Christmas Surprise</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Snow across both screens -->
+    <div class="snow" id="snow"></div>
+
+
+    <!-- =================================
+         FIRST SCREEN: WINTER NIGHT
+    ================================== -->
+
+    <section id="envelope-screen" class="envelope-screen">
+
+        <!-- Stars -->
+        <div class="stars" aria-hidden="true">
+            <span class="star star-1">✦</span>
+            <span class="star star-2">✧</span>
+            <span class="star star-3">·</span>
+            <span class="star star-4">✦</span>
+            <span class="star star-5">·</span>
+            <span class="star star-6">✧</span>
+            <span class="star star-7">·</span>
+            <span class="star star-8">✦</span>
+            <span class="star star-9">·</span>
+            <span class="star star-10">✧</span>
+        </div>
+
+        <!-- Moon -->
+        <div class="moon" aria-hidden="true"></div>
+
+
+        <!-- Pixel-art Santa and reindeer -->
+        <div class="sleigh-flight" aria-hidden="true">
+
+            <svg class="sleigh-art"
+                 viewBox="0 0 520 155"
+                 xmlns="http://www.w3.org/2000/svg"
+                 shape-rendering="crispEdges">
+
+                <defs>
+                    <radialGradient id="rudolphGlow">
+                        <stop offset="0%" stop-color="#fff5bd" stop-opacity="1"/>
+                        <stop offset="25%" stop-color="#ff554d" stop-opacity=".9"/>
+                        <stop offset="65%" stop-color="#ff674f" stop-opacity=".3"/>
+                        <stop offset="100%" stop-color="#ff674f" stop-opacity="0"/>
+                    </radialGradient>
+                </defs>
+
+
+                <!-- Rudolph's red light -->
+                <ellipse cx="449" cy="61" rx="75" ry="65"
+                         fill="url(#rudolphGlow)"/>
+
+
+                <!-- Harness between sleigh and reindeer -->
+                <rect x="139" y="94" width="45" height="3" fill="#e6c783"/>
+                <rect x="226" y="94" width="49" height="3" fill="#e6c783"/>
+                <rect x="321" y="94" width="49" height="3" fill="#e6c783"/>
+
+
+                <!-- FIRST REINDEER -->
+                <g transform="translate(177 19)">
+
+                    <!-- Tail -->
+                    <rect x="2" y="58" width="9" height="6" fill="#8d5a36"/>
+                    <rect x="0" y="54" width="5" height="6" fill="#d8bd93"/>
+
+                    <!-- Body -->
+                    <rect x="10" y="52" width="44" height="19" fill="#98643e"/>
+                    <rect x="17" y="67" width="30" height="7" fill="#d8bd93"/>
+
+                    <!-- Neck -->
+                    <rect x="40" y="34" width="14" height="27" fill="#98643e"/>
+                    <rect x="45" y="37" width="8" height="20" fill="#d8bd93"/>
+
+                    <!-- Head -->
+                    <rect x="42" y="24" width="26" height="18" fill="#c49b6b"/>
+                    <rect x="58" y="31" width="14" height="10" fill="#d8bd93"/>
+
+                    <!-- Eye -->
+                    <rect x="60" y="28" width="4" height="4" fill="#263047"/>
+
+                    <!-- Antlers -->
+                    <rect x="45" y="13" width="5" height="14" fill="#e4d2ad"/>
+                    <rect x="37" y="10" width="8" height="5" fill="#e4d2ad"/>
+                    <rect x="37" y="3" width="5" height="8" fill="#e4d2ad"/>
+                    <rect x="62" y="14" width="5" height="12" fill="#e4d2ad"/>
+                    <rect x="67" y="7" width="6" height="8" fill="#e4d2ad"/>
+
+                    <!-- Legs -->
+                    <rect x="15" y="72" width="7" height="19" fill="#80502f"/>
+                    <rect x="12" y="88" width="10" height="5" fill="#49362e"/>
+                    <rect x="42" y="72" width="7" height="19" fill="#80502f"/>
+                    <rect x="40" y="88" width="10" height="5" fill="#49362e"/>
+
+                </g>
+
+
+                <!-- SECOND REINDEER -->
+                <g transform="translate(272 19)">
+
+                    <rect x="2" y="58" width="9" height="6" fill="#8d5a36"/>
+                    <rect x="0" y="54" width="5" height="6" fill="#d8bd93"/>
+
+                    <rect x="10" y="52" width="44" height="19" fill="#98643e"/>
+                    <rect x="17" y="67" width="30" height="7" fill="#d8bd93"/>
+
+                    <rect x="40" y="34" width="14" height="27" fill="#98643e"/>
+                    <rect x="45" y="37" width="8" height="20" fill="#d8bd93"/>
+
+                    <rect x="42" y="24" width="26" height="18" fill="#c49b6b"/>
+                    <rect x="58" y="31" width="14" height="10" fill="#d8bd93"/>
+
+                    <rect x="60" y="28" width="4" height="4" fill="#263047"/>
+
+                    <rect x="45" y="13" width="5" height="14" fill="#e4d2ad"/>
+                    <rect x="37" y="10" width="8" height="5" fill="#e4d2ad"/>
+                    <rect x="37" y="3" width="5" height="8" fill="#e4d2ad"/>
+                    <rect x="62" y="14" width="5" height="12" fill="#e4d2ad"/>
+                    <rect x="67" y="7" width="6" height="8" fill="#e4d2ad"/>
+
+                    <rect x="15" y="72" width="7" height="19" fill="#80502f"/>
+                    <rect x="12" y="88" width="10" height="5" fill="#49362e"/>
+                    <rect x="42" y="72" width="7" height="19" fill="#80502f"/>
+                    <rect x="40" y="88" width="10" height="5" fill="#49362e"/>
+
+                </g>
+
+
+                <!-- RUDOLPH -->
+                <g transform="translate(367 19)">
+
+                    <rect x="2" y="58" width="9" height="6" fill="#8d5a36"/>
+                    <rect x="0" y="54" width="5" height="6" fill="#d8bd93"/>
+
+                    <rect x="10" y="52" width="44" height="19" fill="#98643e"/>
+                    <rect x="17" y="67" width="30" height="7" fill="#d8bd93"/>
+
+                    <rect x="40" y="34" width="14" height="27" fill="#98643e"/>
+                    <rect x="45" y="37" width="8" height="20" fill="#d8bd93"/>
+
+                    <rect x="42" y="24" width="26" height="18" fill="#c49b6b"/>
+                    <rect x="58" y="31" width="14" height="10" fill="#d8bd93"/>
+
+                    <!-- Eye -->
+                    <rect x="60" y="28" width="4" height="4" fill="#263047"/>
+
+                    <!-- Red nose -->
+                    <rect class="rudolph-nose" x="71" y="32" width="9" height="9" fill="#ff273b"/>
+
+                    <!-- Antlers -->
+                    <rect x="45" y="13" width="5" height="14" fill="#e4d2ad"/>
+                    <rect x="37" y="10" width="8" height="5" fill="#e4d2ad"/>
+                    <rect x="37" y="3" width="5" height="8" fill="#e4d2ad"/>
+                    <rect x="62" y="14" width="5" height="12" fill="#e4d2ad"/>
+                    <rect x="67" y="7" width="6" height="8" fill="#e4d2ad"/>
+
+                    <!-- Legs -->
+                    <rect x="15" y="72" width="7" height="19" fill="#80502f"/>
+                    <rect x="12" y="88" width="10" height="5" fill="#49362e"/>
+                    <rect x="42" y="72" width="7" height="19" fill="#80502f"/>
+                    <rect x="40" y="88" width="10" height="5" fill="#49362e"/>
+
+                </g>
+
+
+                <!-- PIXEL SLEIGH -->
+                <g>
+
+                    <!-- Sleigh runner -->
+                    <rect x="13" y="127" width="12" height="5" fill="#f0d18b"/>
+                    <rect x="25" y="132" width="100" height="5" fill="#f0d18b"/>
+                    <rect x="125" y="127" width="13" height="5" fill="#f0d18b"/>
+                    <rect x="138" y="120" width="7" height="7" fill="#f0d18b"/>
+
+                    <!-- Sleigh body -->
+                    <rect x="28" y="92" width="112" height="8" fill="#d34a57"/>
+                    <rect x="20" y="100" width="126" height="18" fill="#a72e48"/>
+                    <rect x="34" y="118" width="96" height="6" fill="#7e263d"/>
+
+                    <!-- Gold trim -->
+                    <rect x="28" y="97" width="112" height="4" fill="#f4d58b"/>
+                    <rect x="39" y="118" width="92" height="4" fill="#f4d58b"/>
+
+                    <!-- Sleigh seat -->
+                    <rect x="72" y="76" width="54" height="7" fill="#f2d28c"/>
+                    <rect x="80" y="68" width="40" height="8" fill="#a72e48"/>
+
+                    <!-- Santa's body -->
+                    <rect x="77" y="84" width="37" height="31" fill="#ce394a"/>
+                    <rect x="77" y="108" width="37" height="7" fill="#f7f0e1"/>
+                    <rect x="93" y="88" width="6" height="25" fill="#f7f0e1"/>
+
+                    <!-- Santa's face -->
+                    <rect x="83" y="56" width="25" height="25" fill="#f1c39d"/>
+                    <rect x="83" y="72" width="25" height="9" fill="#ffffff"/>
+                    <rect x="89" y="65" width="4" height="4" fill="#263047"/>
+                    <rect x="101" y="65" width="4" height="4" fill="#263047"/>
+
+                    <!-- Santa's hat -->
+                    <rect x="80" y="49" width="32" height="8" fill="#c72f46"/>
+                    <rect x="86" y="41" width="22" height="8" fill="#c72f46"/>
+                    <rect x="92" y="34" width="14" height="7" fill="#c72f46"/>
+                    <rect x="77" y="49" width="38" height="7" fill="#ffffff"/>
+                    <rect x="100" y="29" width="8" height="8" fill="#ffffff"/>
+
+                    <!-- Gift sack -->
+                    <rect x="119" y="75" width="25" height="29" fill="#466d59"/>
+                    <rect x="124" y="68" width="16" height="8" fill="#466d59"/>
+                    <rect x="128" y="75" width="6" height="29" fill="#e7d18d"/>
+
+                </g>
+
+            </svg>
+
+        </div>
+
+
+        <!-- Opening message and envelope -->
+        <div class="opening-content">
+
+            <p class="eyebrow">billy bob jr. sent a letter...</p>
+
+            <div class="envelope"
+                 id="envelope"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Open your Christmas letter">
+
+                <div class="envelope-back"></div>
+
+                <div class="envelope-paper">
+                    <span>✦</span>
+                </div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-flap"></div>
+
+            
+
+            </div>
+
+            <h1>open it, why not?</h1>
+
+        
+
+        </div>
+
+<svg class="north-pole-town"
+     viewBox="0 0 600 110"
+     xmlns="http://www.w3.org/2000/svg"
+     shape-rendering="crispEdges"
+     aria-hidden="true">
+
+
+
+    <!-- Distant pine trees -->
+    <g fill="#173d50">
+        <rect x="15" y="66" width="5" height="30"/>
+        <rect x="8" y="58" width="19" height="12"/>
+        <rect x="11" y="48" width="13" height="12"/>
+        <rect x="14" y="39" width="7" height="11"/>
+
+        <rect x="105" y="68" width="5" height="28"/>
+        <rect x="97" y="59" width="21" height="12"/>
+        <rect x="101" y="49" width="13" height="12"/>
+        <rect x="104" y="40" width="7" height="10"/>
+
+        <rect x="485" y="66" width="5" height="30"/>
+        <rect x="477" y="57" width="21" height="13"/>
+        <rect x="481" y="47" width="13" height="12"/>
+        <rect x="484" y="38" width="7" height="10"/>
+
+        <rect x="566" y="65" width="5" height="31"/>
+        <rect x="558" y="57" width="21" height="12"/>
+        <rect x="562" y="47" width="13" height="12"/>
+        <rect x="565" y="38" width="7" height="10"/>
+    </g>
+
+    <!-- Little left cottage -->
+    <g>
+        <rect x="38" y="70" width="48" height="26" fill="#a9c5d8"/>
+        <rect x="34" y="66" width="56" height="7" fill="#f5f8ff"/>
+        <rect x="34" y="61" width="56" height="6" fill="#b84a5c"/>
+        <rect x="42" y="54" width="40" height="8" fill="#b84a5c"/>
+        <rect x="49" y="48" width="26" height="7" fill="#b84a5c"/>
+        <rect x="74" y="50" width="7" height="13" fill="#8399ad"/>
+        <rect x="76" y="47" width="9" height="4" fill="#f5f8ff"/>
+        <rect x="47" y="78" width="9" height="9" fill="#ffcf79"/>
+        <rect x="68" y="78" width="9" height="9" fill="#ffcf79"/>
+        <rect x="58" y="83" width="8" height="13" fill="#60433d"/>
+        <rect x="45" y="76" width="13" height="2" fill="#e9f2ff"/>
+        <rect x="66" y="76" width="13" height="2" fill="#e9f2ff"/>
+    </g>
+
+    <!-- Second cottage -->
+    <g>
+        <rect x="125" y="76" width="43" height="20" fill="#d4b9a4"/>
+        <rect x="121" y="71" width="51" height="6" fill="#f5f8ff"/>
+        <rect x="121" y="66" width="51" height="6" fill="#466b82"/>
+        <rect x="129" y="59" width="35" height="8" fill="#466b82"/>
+        <rect x="137" y="53" width="19" height="7" fill="#466b82"/>
+        <rect x="139" y="80" width="8" height="8" fill="#ffcf79"/>
+        <rect x="155" y="80" width="8" height="8" fill="#ffcf79"/>
+        <rect x="148" y="85" width="7" height="11" fill="#60433d"/>
+        <rect x="159" y="55" width="6" height="11" fill="#899db1"/>
+    </g>
+
+    <!-- Center bakery -->
+    <g>
+        <rect x="206" y="65" width="65" height="31" fill="#e1c6a5"/>
+        <rect x="201" y="61" width="75" height="6" fill="#f5f8ff"/>
+        <rect x="201" y="55" width="75" height="7" fill="#b94c55"/>
+        <rect x="210" y="46" width="57" height="10" fill="#b94c55"/>
+        <rect x="219" y="39" width="39" height="8" fill="#b94c55"/>
+        <rect x="225" y="32" width="25" height="8" fill="#b94c55"/>
+        <rect x="258" y="43" width="8" height="13" fill="#8195a9"/>
+        <rect x="257" y="40" width="11" height="4" fill="#f5f8ff"/>
+
+        <!-- Bakery sign -->
+        <rect x="224" y="67" width="28" height="7" fill="#f6e7c5"/>
+        <rect x="229" y="69" width="18" height="3" fill="#b94c55"/>
+
+        <!-- Windows and door -->
+        <rect x="213" y="79" width="11" height="11" fill="#ffcf79"/>
+        <rect x="251" y="79" width="11" height="11" fill="#ffcf79"/>
+        <rect x="232" y="80" width="12" height="16" fill="#60433d"/>
+        <rect x="234" y="82" width="8" height="5" fill="#e8b96c"/>
+    </g>
+
+    <!-- Small house with blue roof -->
+    <g>
+        <rect x="306" y="73" width="47" height="23" fill="#a9c5d8"/>
+        <rect x="302" y="68" width="55" height="6" fill="#f5f8ff"/>
+        <rect x="302" y="62" width="55" height="7" fill="#527d99"/>
+        <rect x="310" y="54" width="39" height="9" fill="#527d99"/>
+        <rect x="318" y="47" width="23" height="8" fill="#527d99"/>
+        <rect x="314" y="78" width="9" height="9" fill="#ffcf79"/>
+        <rect x="336" y="78" width="9" height="9" fill="#ffcf79"/>
+        <rect x="326" y="83" width="8" height="13" fill="#60433d"/>
+    </g>
+
+    <!-- Little right cottage -->
+    <g>
+        <rect x="395" y="70" width="51" height="26" fill="#c7b4d6"/>
+        <rect x="391" y="65" width="59" height="6" fill="#f5f8ff"/>
+        <rect x="391" y="59" width="59" height="7" fill="#a34e60"/>
+        <rect x="400" y="51" width="41" height="9" fill="#a34e60"/>
+        <rect x="408" y="44" width="25" height="8" fill="#a34e60"/>
+        <rect x="435" y="49" width="7" height="11" fill="#8195a9"/>
+        <rect x="434" y="46" width="10" height="4" fill="#f5f8ff"/>
+        <rect x="403" y="78" width="10" height="10" fill="#ffcf79"/>
+        <rect x="428" y="78" width="10" height="10" fill="#ffcf79"/>
+        <rect x="416" y="83" width="8" height="13" fill="#60433d"/>
+    </g>
+
+    <!-- Far-right workshop -->
+    <g>
+        <rect x="508" y="76" width="45" height="20" fill="#b7c9d9"/>
+        <rect x="504" y="71" width="53" height="6" fill="#f5f8ff"/>
+        <rect x="504" y="65" width="53" height="7" fill="#527d76"/>
+        <rect x="512" y="57" width="37" height="9" fill="#527d76"/>
+        <rect x="520" y="50" width="21" height="8" fill="#527d76"/>
+        <rect x="516" y="80" width="9" height="9" fill="#ffcf79"/>
+        <rect x="536" y="80" width="9" height="9" fill="#ffcf79"/>
+        <rect x="527" y="85" width="7" height="11" fill="#60433d"/>
+    </g>
+
+    <!-- Tiny snow-covered trees in front -->
+    <g fill="#245568">
+        <rect x="185" y="81" width="4" height="15"/>
+        <rect x="178" y="75" width="18" height="8"/>
+        <rect x="181" y="68" width="12" height="8"/>
+        <rect x="184" y="62" width="6" height="7"/>
+
+        <rect x="370" y="82" width="4" height="14"/>
+        <rect x="363" y="76" width="18" height="8"/>
+        <rect x="366" y="69" width="12" height="8"/>
+        <rect x="369" y="63" width="6" height="7"/>
+    </g>
+
+    <!-- Snow highlights on trees -->
+    <g fill="#eaf5ff">
+        <rect x="178" y="74" width="18" height="3"/>
+        <rect x="181" y="67" width="12" height="3"/>
+        <rect x="363" y="75" width="18" height="3"/>
+        <rect x="366" y="68" width="12" height="3"/>
+    </g>
+
+    <!-- Warm little lights -->
+    <g fill="#ffe5a0">
+        <rect x="95" y="83" width="3" height="3"/>
+        <rect x="289" y="85" width="3" height="3"/>
+        <rect x="464" y="82" width="3" height="3"/>
+    </g>
+
+</svg>
+
+<!-- Flat white snow ground -->
+<div class="snow-ground flat-snow-ground" aria-hidden="true"></div>
+
+</section>
+</section> <!-- CLOSES THE FIRST SCREEN -->
+
+    <!-- =================================
+         SECOND SCREEN: MOOMIN LETTER
+    ================================== -->
+
+    <section id="letter-screen" class="letter-screen hidden">
+
+       <!-- Flat white snow ground -->
+<div class="snow-ground flat-snow-ground" aria-hidden="true"></div>
+
+<img src="tree.png" alt="Glowing Christmas tree" class="christmas-tree">
+        <div class="letter-scene">
+
+            <!-- Moomin image and Santa hat -->
+            <div class="moomin-container">
+
+                <img
+                    src="momin.png"
+                    alt="Moomin"
+                    class="moomin"
+                >
+
+                <!-- Add this image later: a transparent Santa hat -->
+                <img
+                    src="santa.png"
+                    alt=""
+                    class="santa-hat"
+                    aria-hidden="true"
+                >
+
+                <div class="moomin-shadow"></div>
+
+                <span class="moomin-sparkle moomin-sparkle-one">✦</span>
+                <span class="moomin-sparkle moomin-sparkle-two">✧</span>
+
+            </div>
+
+
+            <!-- Thought bubble -->
+            
+
+
+                <div class="thought-bubble">
+
+                    <span class="bubble-sparkle sparkle-one">✦</span>
+                    <span class="bubble-sparkle sparkle-two">✧</span>
+
+                    <h1>MERRY CHRISTMAS!</h1>
+
+                    <p>
+                        Wishing you a christmas filled with good food and much laughter.
+                        Sending a little extra holiday cheer your way in Taiwan! 🎅🎅🎅
+                    </p>
+
+                
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
